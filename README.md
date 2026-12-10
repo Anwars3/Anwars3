@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I’m Anwar
 
-<!--
-**Anwars3/Anwars3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I learn by building tools for video, motion graphics, and practical AI workflows.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Tifo Studio](https://github.com/Anwars3/gemini-cli/pull/1)** is a prototype web app for animating football tactics. The linked pull request shows the work in progress on my Gemini CLI fork. It has not been merged into the original project.
+
+## What I’m exploring
+
+- Motion graphics that explain an idea clearly
+- Local AI models for drafting and summarizing
+- Small tools that make video production simpler
